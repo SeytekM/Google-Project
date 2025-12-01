@@ -1,0 +1,8 @@
+{
+  "name": "Pilot version SM",
+  "description": "AI-powered land evaluation assistant for Bishkek, providing construction suitability analysis, chatbots, and site image processing.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
